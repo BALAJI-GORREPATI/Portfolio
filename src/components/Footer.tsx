@@ -1,7 +1,8 @@
 import React from 'react';
-import { ArrowUp, Mail, MapPin } from 'lucide-react';
+import { ArrowUp, MapPin } from 'lucide-react';
 import { personalInfo } from '../data/portfolioData';
 import { GithubIcon, LinkedinIcon } from './icons/SocialIcons';
+import { EmailActionMenu } from './EmailActionMenu';
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -45,13 +46,12 @@ export const Footer: React.FC = () => {
             >
               <LinkedinIcon className="w-4 h-4" />
             </a>
-            <a
-              href={`mailto:${personalInfo.email}`}
-              className="p-2 rounded-lg bg-[#1f7a8c]/40 hover:bg-[#77b255] text-[#e7f4f4] hover:text-white transition-colors border border-white/15"
-              aria-label="Email"
-            >
-              <Mail className="w-4 h-4" />
-            </a>
+            <EmailActionMenu
+              buttonClassName="p-2 rounded-lg bg-[#1f7a8c]/40 hover:bg-[#77b255] text-[#e7f4f4] hover:text-white transition-colors border border-white/15"
+              iconClassName="w-4 h-4"
+              placement="top"
+              ariaLabel="Email"
+            />
             <span
               className="p-2 rounded-lg bg-[#1f7a8c]/40 hover:bg-[#77b255] text-[#e7f4f4] hover:text-white transition-colors border border-white/15 cursor-default"
               title={personalInfo.location}

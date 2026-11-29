@@ -1,8 +1,9 @@
 import React from 'react';
-import { ArrowRight, Code2, Send, Mail } from 'lucide-react';
+import { ArrowRight, Code2, Send } from 'lucide-react';
 import { personalInfo } from '../data/portfolioData';
 import { GithubIcon, LinkedinIcon } from './icons/SocialIcons';
 import { ParticleNetwork } from './ParticleNetwork';
+import { EmailActionMenu } from './EmailActionMenu';
 
 export const Hero: React.FC = () => {
   const scrollTo = (href: string) => {
@@ -97,13 +98,12 @@ export const Hero: React.FC = () => {
           >
             <LinkedinIcon className="w-5 h-5" />
           </a>
-          <a
-            href={`mailto:${personalInfo.email}`}
-            className="p-2.5 rounded-xl bg-white hover:bg-[#eef7e8] text-[#65776d] hover:text-[#77b255] border border-[#e3dccd] hover:border-[#77b255]/50 transition-colors shadow-sm"
-            aria-label="Email Address"
-          >
-            <Mail className="w-5 h-5" />
-          </a>
+          <EmailActionMenu
+            buttonClassName="p-2.5 rounded-xl bg-white hover:bg-[#eef7e8] text-[#65776d] hover:text-[#77b255] border border-[#e3dccd] hover:border-[#77b255]/50 transition-colors shadow-sm"
+            iconClassName="w-5 h-5"
+            placement="bottom"
+            ariaLabel="Email Address"
+          />
         </div>
       </div>
     </section>
