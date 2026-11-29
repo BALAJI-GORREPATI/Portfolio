@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="#334155" stroke-width="0.5" opacity="0.3">
+    <line x1="0" y1="90" x2="800" y2="90"/>
+    <line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/>
+    <line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/>
+    <line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+
+  <!-- Ambient Glow -->
+  <circle cx="400" cy="225" r="180" fill="#6366f1" opacity="0.12" filter="blur(60px)"/>
+  <circle cx="550" cy="280" r="140" fill="#06b6d4" opacity="0.1" filter="blur(50px)"/>
+
+  <!-- Dashboard Mockup Card -->
+  <rect x="120" y="70" width="560" height="310" rx="16" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5" opacity="0.95"/>
+
+  <!-- Window Header -->
+  <rect x="120" y="70" width="560" height="42" rx="16" fill="#0f172a"/>
+  <rect x="120" y="96" width="560" height="16" fill="#0f172a"/>
+  <line x1="120" y1="112" x2="680" y2="112" stroke="#334155" stroke-width="1"/>
+  
+  <circle cx="150" cy="91" r="5" fill="#ef4444" opacity="0.8"/>
+  <circle cx="168" cy="91" r="5" fill="#f59e0b" opacity="0.8"/>
+  <circle cx="186" cy="91" r="5" fill="#10b981" opacity="0.8"/>
+  <text x="400" y="96" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="500" text-anchor="middle">StockFlow — Inventory &amp; Ledger Hub</text>
+
+  <!-- Metric Cards Inside Window -->
+  <rect x="150" y="135" width="150" height="75" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="165" y="158" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Total Products</text>
+  <text x="165" y="190" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="bold">1,482</text>
+
+  <rect x="325" y="135" width="150" height="75" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="340" y="158" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Inventory Value</text>
+  <text x="340" y="190" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="22" font-weight="bold">$48,250</text>
+
+  <rect x="500" y="135" width="150" height="75" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="515" y="158" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Low-Stock Alerts</text>
+  <text x="515" y="190" fill="#f43f5e" font-family="system-ui, sans-serif" font-size="22" font-weight="bold">3 Items</text>
+
+  <!-- Table / Ledger Rows -->
+  <rect x="150" y="230" width="500" height="125" rx="10" fill="#0b1120" stroke="#334155" stroke-width="1"/>
+  
+  <!-- Row 1 -->
+  <rect x="165" y="246" width="90" height="10" rx="4" fill="#475569"/>
+  <rect x="290" y="246" width="60" height="10" rx="4" fill="#334155"/>
+  <rect x="420" y="246" width="50" height="10" rx="4" fill="#10b981" opacity="0.8"/>
+  <rect x="580" y="246" width="50" height="10" rx="4" fill="#6366f1" opacity="0.8"/>
+
+  <!-- Row 2 -->
+  <line x1="150" y1="270" x2="650" y2="270" stroke="#1e293b" stroke-width="1"/>
+  <rect x="165" y="284" width="110" height="10" rx="4" fill="#475569"/>
+  <rect x="290" y="284" width="50" height="10" rx="4" fill="#334155"/>
+  <rect x="420" y="284" width="60" height="10" rx="4" fill="#10b981" opacity="0.8"/>
+  <rect x="580" y="284" width="50" height="10" rx="4" fill="#6366f1" opacity="0.8"/>
+
+  <!-- Row 3 -->
+  <line x1="150" y1="308" x2="650" y2="308" stroke="#1e293b" stroke-width="1"/>
+  <rect x="165" y="322" width="80" height="10" rx="4" fill="#475569"/>
+  <rect x="290" y="322" width="70" height="10" rx="4" fill="#334155"/>
+  <rect x="420" y="322" width="55" height="10" rx="4" fill="#f43f5e" opacity="0.8"/>
+  <rect x="580" y="322" width="50" height="10" rx="4" fill="#6366f1" opacity="0.8"/>
+</svg>

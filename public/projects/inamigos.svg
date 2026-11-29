@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ngoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1518"/>
+      <stop offset="50%" stop-color="#12252a"/>
+      <stop offset="100%" stop-color="#060c0e"/>
+    </linearGradient>
+    <linearGradient id="warmGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f7a8c"/>
+      <stop offset="100%" stop-color="#77b255"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5b84b"/>
+      <stop offset="100%" stop-color="#d96c4a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#ngoBg)"/>
+
+  <!-- Ambient Organic Glow -->
+  <circle cx="260" cy="190" r="170" fill="#1f7a8c" opacity="0.15" filter="blur(65px)"/>
+  <circle cx="580" cy="250" r="160" fill="#77b255" opacity="0.12" filter="blur(60px)"/>
+
+  <!-- Browser Frame -->
+  <rect x="110" y="65" width="580" height="320" rx="16" fill="#0e1d21" stroke="#223e44" stroke-width="1.5" opacity="0.95"/>
+
+  <!-- Top bar -->
+  <rect x="110" y="65" width="580" height="42" rx="16" fill="#081215"/>
+  <rect x="110" y="90" width="580" height="17" fill="#081215"/>
+  <line x1="110" y1="107" x2="690" y2="107" stroke="#1b3035" stroke-width="1"/>
+  
+  <circle cx="138" cy="86" r="4.5" fill="#ef4444" opacity="0.8"/>
+  <circle cx="154" cy="86" r="4.5" fill="#f59e0b" opacity="0.8"/>
+  <circle cx="170" cy="86" r="4.5" fill="#10b981" opacity="0.8"/>
+  <text x="400" y="91" fill="#88a59b" font-family="system-ui, sans-serif" font-size="12" font-weight="500" text-anchor="middle">InAmigos Foundation — Social Impact &amp; Community Platform</text>
+
+  <!-- Hero Banner Mockup -->
+  <rect x="140" y="125" width="520" height="110" rx="12" fill="#142c31" stroke="#25484f" stroke-width="1"/>
+  <rect x="160" y="145" width="120" height="18" rx="6" fill="#77b255" opacity="0.85"/>
+  <text x="220" y="158" fill="#ffffff" font-family="system-ui, sans-serif" font-size="9" font-weight="bold" text-anchor="middle">EDUCATION &amp; AID</text>
+
+  <text x="160" y="185" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="bold">Empowering Communities Through Real Impact</text>
+  <text x="160" y="205" fill="#9db7ae" font-family="system-ui, sans-serif" font-size="11">Women empowerment, child education, and environmental sustainability initiatives.</text>
+
+  <!-- 3 Pillar Cards -->
+  <rect x="140" y="250" width="160" height="110" rx="10" fill="#12252a" stroke="#203d44" stroke-width="1"/>
+  <circle cx="165" cy="275" r="14" fill="#1f7a8c" opacity="0.7"/>
+  <text x="165" y="280" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">🌱</text>
+  <text x="190" y="278" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Tree Planting</text>
+  <text x="155" y="305" fill="#88a59b" font-family="system-ui, sans-serif" font-size="10">5,000+ Saplings Planted</text>
+  <rect x="155" y="325" width="70" height="16" rx="4" fill="#1f7a8c" opacity="0.3"/>
+  <text x="190" y="336" fill="#7cd8e8" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle">Active Goal</text>
+
+  <rect x="320" y="250" width="160" height="110" rx="10" fill="#12252a" stroke="#203d44" stroke-width="1"/>
+  <circle cx="345" cy="275" r="14" fill="#77b255" opacity="0.7"/>
+  <text x="345" y="280" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">📚</text>
+  <text x="370" y="278" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Education Aid</text>
+  <text x="335" y="305" fill="#88a59b" font-family="system-ui, sans-serif" font-size="10">1,200+ Students Supported</text>
+  <rect x="335" y="325" width="70" height="16" rx="4" fill="#77b255" opacity="0.3"/>
+  <text x="370" y="336" fill="#a4e480" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle">Community</text>
+
+  <rect x="500" y="250" width="160" height="110" rx="10" fill="#12252a" stroke="#203d44" stroke-width="1"/>
+  <circle cx="525" cy="275" r="14" fill="#f5b84b" opacity="0.7"/>
+  <text x="525" y="280" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">🤝</text>
+  <text x="550" y="278" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Volunteering</text>
+  <text x="515" y="305" fill="#88a59b" font-family="system-ui, sans-serif" font-size="10">800+ Active Volunteers</text>
+  <rect x="515" y="325" width="70" height="16" rx="4" fill="#f5b84b" opacity="0.3"/>
+  <text x="550" y="336" fill="#fbd38d" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle">Join Mission</text>
+</svg>
